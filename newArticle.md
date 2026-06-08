@@ -2,7 +2,7 @@
 title: Новая статья
 ---
 
-Это новая статawdawdawdawdья 2 master
+Это новмая статawdawdawdawdья 2 master
 
 ## Загwawdоловок
 
@@ -10,10 +10,10 @@ title: Новая статья
 
 -  Списо
 
--  щлфцлвщ
+-  щлфцлвщд
 
--  kowбщadkoawdkoк 2
+-  kowбщad2koawdkoк 2
 
--  Список 3
+-  Список 3дж
 
-[image:./newArticle_0.png:::0,0,100,100:69::477px:86px]
+[image:./newArticle_0.png::дз:0,0,100,100:69::477px:86px:center]
