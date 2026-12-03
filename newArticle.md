@@ -2,18 +2,14 @@
 title: Новая статья
 ---
 
-Это новая статья 2 master3
+Это новая статья 2 master3_2 change
 
 ## Загwawdоловок
 
--  Список 1
+- Список 1
+- Списо
+- щлфцлвщ
+- kowбщadkoawdkoк 2
+- Список 3
 
--  Списо
-
--  щлфцлвщ
-
--  kowбщadkoawdkoк 2
-
--  Список 3
-
-[image:./newArticle_0.png:::0,0,100,100:69::477px:86px]
+![](./newArticle_0.png){width=477px height=86px scale=69}
